@@ -28,8 +28,6 @@ Includes:
 - JSON metadata (`exerciseId`, muscles, equipment, difficulty, instructions)
 - Instant ZIP download
 
-👉 **[Download Free Pack →](https://vitalanimations.com/free-pack)**
-
 Looking for more exercises or additional categories (yoga, pilates, office workouts)? The full collections are at [vitalanimations.com](https://vitalanimations.com).
 
 ---
