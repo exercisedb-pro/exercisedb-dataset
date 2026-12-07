@@ -8,7 +8,6 @@
 🌐 **Website:** [vitalanimations.com](https://vitalanimations.com)
 
 ---
-
 ## 🎁 Try Our Exercise Animation API Free
 
 **Build your fitness product with the best of Vital Animations.**
@@ -19,7 +18,7 @@
 - 🔌 **Easy integration:** simple REST endpoints, JSON data and MP4 video
 - 🛠️ **Built for developers:** fitness apps, websites, platforms and AI coaches
 
-### 👉 [Try it now: Exercises by Vital Animations](https://rapidapi.com/profilesleetcode/api/exercises-by-vital-animations)
+👉 [**Try it now on RapidAPI**](https://rapidapi.com/profilesleetcode/api/exercises-by-vital-animations)
 
 ---
 
